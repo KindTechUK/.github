@@ -4,8 +4,6 @@ Shared files for every repository in the [KindTechUK](https://github.com/KindTec
 
 [Website](https://kindte.ch) · [Questions and ideas](https://github.com/KindTechUK/uk-open-data/discussions) · [Contribute](CONTRIBUTING.md) · [Roadmap](ROADMAP.md)
 
-[Billy: Discussions is off on every Kindtech repo today. Turn it on in uk-open-data before this merges, or this link leads nowhere.]
-
 | File | What it is for |
 | --- | --- |
 | `profile/README.md` | The text shown on the organisation's GitHub page |

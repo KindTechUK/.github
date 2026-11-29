@@ -1,14 +1,11 @@
 # Kindtech roadmap
 
-What we plan to work on in the three months after the launch on 3 December
-2026. [Billy: confirm the window, for example December 2026 to February 2027.]
+What we plan to work on from December 2026 to February 2027, the three months
+after the launch on 3 December 2026.
 
 This is a plan, not a promise. The order will change with what charities tell
 us in the first weeks, and with which tools they use. Nothing here has a date
 until it ships.
-
-[Billy: the plan says the public roadmap is a GitHub Project. Make the project
-from this list and link it here, or keep this file as the roadmap.]
 
 ## Kindtech Evidence and the uk-open-data package
 
@@ -40,15 +37,6 @@ from this list and link it here, or keep this file as the roadmap.]
 - **Signed installers for macOS and Windows**, so your computer does not warn
   you when you install it.
 
-## Opening up
-
-[Billy: keep or drop this section. Both tools are private today.]
-
-- **A test of how well AI assistants answer a charity's questions about its
-  own data**, made public when its release checks pass.
-- **An index of UK guidance for AI assistants**, with the licence of each
-  source attached, made public once it is ready.
-
 ## How we work with contributors
 
 - **A weekly time to go through new issues**, and a reply to every new issue
@@ -56,19 +44,10 @@ from this list and link it here, or keep this file as the roadmap.]
 - **Contributors named in the release notes.**
 - **A short page on who decides and how someone becomes a maintainer**, and a
   note on using the Kindtech name.
-- **A newsletter for charities** who will never open GitHub. [Billy: the
-  newsletter tool is not chosen yet. Keep this line?]
-
-## Not planned yet
-
-[Billy: say whether to show the workspace direction here: saved analyses rerun
-each month from the charity's own folder, and a monthly review page. The plan
-keeps phase 2 a draft until the discovery calls.]
+- **A newsletter for charities** who will never open GitHub.
 
 ## Have your say
 
 Tell us what would help you most. Open an issue on the project it is about,
 or start a
 [discussion](https://github.com/KindTechUK/uk-open-data/discussions).
-[Billy: Discussions is off on every Kindtech repo today. Turn it on in
-uk-open-data before this merges, or this link leads nowhere.]
