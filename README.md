@@ -2,6 +2,8 @@
 
 Shared files for every repository in the [KindTechUK](https://github.com/KindTechUK) organisation.
 
+[Website](https://kindte.ch) · [Questions and ideas](https://github.com/KindTechUK/uk-open-data/discussions) · [Contribute](CONTRIBUTING.md) · [Roadmap](ROADMAP.md)
+
 | File | What it is for |
 | --- | --- |
 | `profile/README.md` | The text shown on the organisation's GitHub page |
@@ -10,6 +12,7 @@ Shared files for every repository in the [KindTechUK](https://github.com/KindTec
 | `SECURITY.md` | How to report a security or privacy problem |
 | `AI_POLICY.md` | What we ask of contributions made with AI tools |
 | `SUPPORT.md` | Where to ask a question |
+| `ROADMAP.md` | What we plan to work on next |
 | `.github/ISSUE_TEMPLATE/` | The forms for reporting a bug or proposing a change |
 | `.github/PULL_REQUEST_TEMPLATE.md` | The outline of a pull request description |
 
