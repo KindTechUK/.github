@@ -10,7 +10,7 @@ Seven projects with one aim: a small charity should be able to answer its own qu
 
 | Project | What it does | Where it is |
 | --- | --- | --- |
-| [uk-open-data](https://github.com/KindTechUK/uk-open-data) | Python package for UK open data: area boundaries, official statistics, postcodes and deprivation indices for all four nations. Includes worked charity case studies you can run in the browser. Up to version 0.1 it was called `kindtech`. [Docs](https://kindtechuk.github.io/uk-open-data/) | Use it today |
+| [uk-open-data](https://github.com/KindTechUK/uk-open-data) | UK open data in Python for civil society, from charities and community groups to researchers and students. Includes worked charity case studies you can run in the browser. Up to version 0.1 it was called `kindtech`. [Docs](https://kindtechuk.github.io/uk-open-data/) | Use it today |
 | [Skills for AI assistants](https://github.com/KindTechUK/plugins) | Skills that bring UK charity know-how and UK open data into the assistant you already use. The first helps write the evidence of local need for a grant application. | Early version |
 | [open-foi](https://github.com/KindTechUK/open-foi) | Command-line search of Freedom of Information requests on WhatDoTheyKnow | Use it today |
 | [Charity AI use cases](https://github.com/KindTechUK/awesome-charity-ai-use-cases) | A list of real examples of charities using AI, with what they learned | Use it today |
