@@ -15,7 +15,7 @@ Seven projects with one aim: a small charity should be able to answer its own qu
 | [open-foi](https://github.com/KindTechUK/open-foi) | Command-line search of Freedom of Information requests on WhatDoTheyKnow | Use it today |
 | [Charity AI use cases](https://github.com/KindTechUK/awesome-charity-ai-use-cases) | A list of real examples of charities using AI, with what they learned | Use it today |
 | Kindtech Evidence | Ready-made analyses that set your data against UK open data: who you reach, where need is high, who you miss. Each gives figures you can quote, a map and the working. The analyses are in the uk-open-data package today. | Opening soon |
-| Research graph | A research tool that keeps a source for every fact it records | Opening soon |
+| [Analects](https://github.com/KindTechUK/analects) | A research tool that keeps a source for every fact it records | Early version |
 | Folio | A transcription app that runs entirely on your own computer | Opening soon |
 
 ## Get involved
