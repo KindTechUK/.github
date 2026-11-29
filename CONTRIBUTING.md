@@ -11,12 +11,14 @@ You do not need to write code.
 - **Tell us what broke.** An issue with what you did, what you expected and what happened is the most useful thing there is.
 - **Tell us what you cannot answer.** If you work at a charity and there is a question your data cannot answer today, open an issue and describe it. Real questions decide what we build next.
 - **Add a use case.** Add an example of a charity using AI to the [use cases list](https://github.com/KindTechUK/awesome-charity-ai-use-cases). This needs no code.
-- **Add a data source.** Teach the open data package to read another public dataset.
-- **Add a worked analysis.** Turn a real charity question into a notebook others can run with their own data.
-- **Add a skill.** Package a piece of UK charity know-how so an AI assistant can use it, with tests that show it helps.
+- **Add a data source.** Teach the open data package to read another public dataset. Read the guide to [adding a data source](https://kindtechuk.github.io/uk-open-data/contribute/add-a-data-source/).
+- **Add an analysis.** Turn a question charities keep asking into a ready-made analysis, with its sources, working and checks. Read the guide to [adding an analysis](https://kindtechuk.github.io/uk-open-data/contribute/add-an-analysis/).
+- **Add a skill.** Package a piece of UK charity know-how so an AI assistant can use it, with tests that show it helps. Read the guide to [adding a skill](https://github.com/KindTechUK/plugins/blob/main/CONTRIBUTING.md).
 - **Improve the docs.** If something confused you, it will confuse the next person.
 
-Issues labelled `good first issue` are small and well described. Issues labelled `help wanted` are ones we would be glad for someone to take.
+Each guide has a template for the issue, the steps and a checklist for the pull request.
+
+Issues labelled `good first issue` are small and well described. Issues labelled `help wanted` are ones we would be glad for someone to take. The [roadmap](ROADMAP.md) says what we plan to work on next.
 
 ## Before you start
 
